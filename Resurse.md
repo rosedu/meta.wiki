@@ -1,5 +1,5 @@
 ## Fizice
-* Banner-up (EG-306, de întrebat pe Laura Vasilescu)
+* Roll-up (EG-306, de întrebat pe Laura Vasilescu)
 * Proiector (poate fi împrumutat de la Daniel Rosner)
 * Cască bluetooth pentru înregistrări de prezentări
 * Cameră video (poate fi împrumutat de la Daniel Rosner)
@@ -13,3 +13,6 @@
 * [Twitter](https://twitter.com/rosedu_org)
 * [YouTube](http://www.youtube.com/roseduorg)
 * [LinkedIn](http://www.linkedin.com/company/rosedu)
+
+## Colaboratori
+* [Spreadsheet furnizori](https://docs.google.com/a/rosedu.org/spreadsheet/ccc?key=0Ah_bxR-luXRzdHhYTkQtYmdfMWF6YjZOaFJZZUExT1E&usp=drive_web#gid=5) (tricouri, stickere, cărți de vizită, afișe, roll-up)
