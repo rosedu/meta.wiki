@@ -14,5 +14,8 @@
 * [YouTube](http://www.youtube.com/roseduorg)
 * [LinkedIn](http://www.linkedin.com/company/rosedu)
 
-## Colaboratori
+## Furnizori
 * [Spreadsheet furnizori](https://docs.google.com/a/rosedu.org/spreadsheet/ccc?key=0Ah_bxR-luXRzdHhYTkQtYmdfMWF6YjZOaFJZZUExT1E&usp=drive_web#gid=5) (tricouri, stickere, cărți de vizită, afișe, roll-up)
+
+## Colaboratori
+TODO: listă de contacte care pot transmite mesaje la alte grupuri (ex. ASE, UniBuc, licee, etc)
