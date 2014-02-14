@@ -13,3 +13,9 @@
 * **Prezentatori:** Alex Eftimie, Alex Morega
 * **Locație:** EG-306
 * **Poze:** [Facebook](https://www.facebook.com/media/set/?set=a.537260582991260.1073741827.533145333402785&type=1)
+
+
+#### 25 aprilie
+* **Titlu:** Flask
+* **Prezentatori:** Alex Eftimie, Alex Morega
+* **Locație:** EG-106
