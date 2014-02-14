@@ -1,0 +1,28 @@
+## 2013
+* [[CDL UniBuc|cdl-2013-unibuc]]
+* [[CS for High School|cs4hs-2013]]
+* [[Py4School|py4school-2013]]
+* [[Tech Talks (with Spam Experts)|tt-2013-spam]]
+* [[WebDev|webdev-2013]]
+* [[World of USO|wouso-2013]]
+* [[Linux Install Fest|lif-2013]]
+* [[Linux Essentials|le-2013]]
+* [[Summer Workshops|workshops-2013]]
+* [[ROSEdu Summer of Code|rsoc-2013]]
+* [[Open Source Summer School|osss-2013]]
+* [[CS for Girls|cs4girls-2013]]
+* [[Web Workshops (Flask)|ww-2013-flask]]
+* [[CDL 2013|cdl-2013]]
+* [[Upstream Challenge|uc-2013]]
+
+## 2012
+
+## 2011
+
+## 2010
+
+## 2009
+
+## 2008
+
+## 2007
