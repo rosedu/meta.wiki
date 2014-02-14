@@ -1,0 +1,3 @@
+- ce trebuie făcut ca membru
+- cu cine interacționez
+- roluri și funcții
