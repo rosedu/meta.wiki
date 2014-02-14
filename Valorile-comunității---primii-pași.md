@@ -1,0 +1,2 @@
+- cum să devii membru al comunității
+- ce înseamnă RD
