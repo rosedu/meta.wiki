@@ -13,9 +13,11 @@
 * [[CS for Girls|cs4girls-2013]]
 * [[Web Workshops (Flask)|ww-2013-flask]]
 * [[CDL 2013|cdl-2013]]
+* [[Workshop dezvoltarea carierei|workshop-2013-cariere]]
 * [[Upstream Challenge|uc-2013]]
 
 ## 2012
+
 
 ## 2011
 
