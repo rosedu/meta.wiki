@@ -1,0 +1,1 @@
+- o descriere pentru membri comunității, răspunde la întrebarea: în ce să mă implic și de ce;
