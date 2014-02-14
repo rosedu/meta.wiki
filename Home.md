@@ -1,1 +1,1 @@
-Welcome to the meta wiki!
+[[Istoric evenimente|istoric]]
