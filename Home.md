@@ -1,1 +1,1 @@
-[[Istoric evenimente|istoric]]
+[[Istoric evenimente|Istoric-de-evenimente]]
