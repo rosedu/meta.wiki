@@ -1,4 +1,8 @@
 ## Fizice
+* Banner-up (EG-306, de întrebat pe Laura Vasilescu)
+* Proiector (poate fi împrumutat de la Daniel Rosner)
+* Cască bluetooth pentru înregistrări de prezentări
+* Cameră video (poate fi împrumutat de la Daniel Rosner)
 
 ## Electronice
 * [Liste de discuții](http://lists.rosedu.org/)
