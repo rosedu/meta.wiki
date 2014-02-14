@@ -11,7 +11,7 @@
 * [[ROSEdu Summer of Code|rsoc-2013]]
 * [[Open Source Summer School|osss-2013]]
 * [[CS for Girls|cs4girls-2013]]
-* [[Web Workshops (Flask)|ww-2013-flask]]
+* [[Web Workshops|ww-2013]]
 * [[CDL 2013|cdl-2013]]
 * [[Workshop dezvoltarea carierei|workshop-2013-cariere]]
 * [[Upstream Challenge|uc-2013]]
