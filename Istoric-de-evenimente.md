@@ -1,6 +1,6 @@
 ## 2013
 * [[CDL UniBuc|cdl-2013-unibuc]]
-* [[CS for High School|cs4hs-2013]]
+* [[CS for High School|_cs4hs-2013]]
 * [[Py4School|py4school-2013]]
 * [[Tech Talks (with Spam Experts)|tt-2013-spam]]
 * [[WebDev|webdev-2013]]
