@@ -1,3 +1,6 @@
+Acesta este wiki-ul intern ROSEdu. Este locul unde notăm informații pe care vrem să le ținem minte ca și comunitate: cum organizăm evenimente, cum anunțăm activitățile noastre, care sunt procedurile formale legate de asociație, și nu în ultimul rând, ce lucruri notabile a făcut ROSEdu până acum.
+
+
 [[Istoric evenimente|Istoric-de-evenimente]]
 
 [[Resurse|Resurse]]
