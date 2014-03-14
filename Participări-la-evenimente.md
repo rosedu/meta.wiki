@@ -1,5 +1,7 @@
 ## 2014
 
+* Seminar geo-spatial.org, 4 Aprilie - Prezentare: Alex Morega
+* Open Source Iași, 15 Martie - Prezentare: Răzvan Deaconescu & Alex Eftimie, Flavius Anton
 
 ## 2013
 * [Programatica](http://www.agora.ro/conferinta/programatica-open-source-2013), 14 noiembrie - Prezentare: Matei Oprea, Alex Morega
