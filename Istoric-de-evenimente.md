@@ -1,3 +1,7 @@
+## 2014
+* [[CDL Etti|cdl-2014-etti]]
+* [[CDL Free for all|cdl-2014]]
+
 ## 2013
 * [[CDL UniBuc|cdl-2013-unibuc]]
 * [[CS for High School|_cs4hs-2013]]
