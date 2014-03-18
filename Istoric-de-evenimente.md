@@ -1,5 +1,5 @@
 ## 2014
-* [[CDL Etti|cdl-2014-etti]]
+* [[CDL ETTI|cdl-2014-etti]]
 * [[CDL Free for all|cdl-2014]]
 
 ## 2013
