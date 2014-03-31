@@ -16,7 +16,7 @@ Ordinea în săli după desfășurarea evenimentelor este o prioritate pentru or
 
 * La plecare scaunele se așează în pozițiile lor.
 * La plecare sistemele se sting.
-* La plecare tastaturile, moușii, monitoarele sunt pe locurile lor.
+* La plecare tastaturile, moușii, monitoarele, sistemele sunt pe locurile lor.
 * Dacă au fost scoase cabluri din priză sau cabluri UTP din sisteme, se vor pune la loc.
 * Dacă e plin coșul de gunoi, se strânge și se pune în fața ușii. Apoi este anunțat responsabilul de sală că e nevoie de un nou sac de gunoi. Dacă există sac de gunoi se pune acela în loc.
 * Nu se lasă sticle, șervețele sau alte lucruri în sală.
