@@ -1,3 +1,0 @@
-- unde comunicăm
-- ce comunicăm
-- cum comunicăm?
