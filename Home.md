@@ -9,7 +9,7 @@ Acesta este wiki-ul intern ROSEdu. Este locul unde notăm informații pe care vr
 
 [[Asociația for dummies|Asociația-for-dummies]]
 
-[[Canale de comunicare|Canale-de-comunicare]]
+[[Social Media|Social-Media]]
 
 [[Howto-uri organizare|Howto-uri-organizare]]
 
