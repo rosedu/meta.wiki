@@ -6,7 +6,7 @@
 * Youtube (sync cu G+)
 
 ### Politici
-* Postări în limbda engleză (în cazurile speciale se face post în ambele limbi)
+* Postări în limba engleză (în cazurile speciale se face post în ambele limbi)
 * Blog post-urile le share-uim
 * răspunsuri în “limba întrebării”
 * Timing postări / evenimente:
