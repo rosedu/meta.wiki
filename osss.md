@@ -12,3 +12,22 @@ rămâne la alegerea organizatorilor), totuși e vară, e vacanță și
 În general OSSS este exact după sesiune, scopul e ca studenții să nu fie
 stresați/constrânși de examene și alte proiecte, din contră.
 
+
+Informatii utile prinvind organizarea evenimentului:
+- selecția studenților începerea lui aprilie două săptămâni până la strângerea oamenilor
+- prezentare pentru recrutarea oamenilor nu doar în ACS
+- participanții sunt proaspeți în Open Source, prioritari cei cu mai puțină experiență
+- de făcut programul în avans, ca oamenii să știe înainte de sesiune ce se întâmplă (vezi docurile vechi) 
+- liste diferite pentru prezentări tehnice și non tehnice
+- de stabilit workshop-urile care se vor tine
+- asigurat că cei care sunt acceptați se și țin de cuvânt
+- maxim 15 persoane
+- de vorbit din timp cu oamenii care ar vrea să ne ajute
+- prima zi sa fie dedicată cunoașterii participanților (joculeț de cunoaștere)
+- în cazul mesei asigurate să mergem pe meniul casei de la Helin (mai putină bataie de cap)
+- organizare ieșiri distractive
+- gasit sală cu calculatoare funcționale
+- tricouri și diplome
+- vorbit cu RD pentru acces pe koala.cs.pub.ro pentru a edita wiki-ul
+
+
