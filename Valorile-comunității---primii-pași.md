@@ -1,2 +1,2 @@
 - cum să devii membru al comunității
-- ce înseamnă RD
+- ce înseamnă RD, cine e perfectă și alte inside jokes
