@@ -1,40 +1,71 @@
-# RFC organizare GitHub
+# Cum adaug un repo?
 
-### Motivație
+1. [responsabil] Trimite mail la github@rosedu.org cu detalii repo (nume, descriere, privat/public, limbaj de bază)
+    * dacă e privat: lista oamenilor care vor contribui la el
+2. [github-team] Creează repo cu README.md și .gitignore inițial pe bază de limbaj
+3. [github-team] Configurează hook IRC
+4. [github-team] Adaugă echipa la repo
+    * repo public: ROSEdu members
+    * repo privat: echipă nouă, cu membrii din lista dată pe mail
+5. [github-team] Mail de reply că a fost realizat repo-ul
+5. [responsabil] Lucrează cu repo-ul
 
-* 165 membri
-  * unii doar pentru că au participat la un proiect, nu sunt membri ai comunității, nu s-au implicat după
-* 44 echipe
-  * owners: 13 membri, ar trebui redusă la cei din aliasul github@rosedu.org (vezi [[Echipe | Echipe]])
-  * echipă de ROSEdu members: aici ar trebui să fie toți
-  * 2 echipe de CDL cu 10+ oameni
-  * echipe separate pentru proiecte, multe din ele cu doar 2-3 membri
-* 81 repos din care
-  * 8 forks (2 de la proiecte externe, 6 de pe pagini personale, 1 -- Pidgin -- convertit)
-  * 3 private (2 WoUSO based, 1 LPIC)
+***
 
-### Propuneri
+# Cum adaug un membru nou la un repo public?
 
-1. 3 echipe principale:
-  1. ROSEdu owners == alias github@rosedu.org
-  2. ROSEdu members == membri ai _comunității_ (nu asociației) care s-au implicat în mai mult de un eveniment
-  3. ROSEdu participants == participanți la un eveniment care nu s-au implicat mai târziu în alte proiecte (numele poate fi schimbat)
-2. Echipe speciale pentru proiectele private: echipele care sunt acum
-3. Drepturi echipe:
-  1. ROSEdu owners: drepturi depline asupra organizației pe GitHub
-  2. ROSEdu members: admin access to all repos
-  3. ROSEdu participants: write access to event repos
-  4. Echipe pentru proiecte: admin access
-4. Verificat și oferit drepturi minimale pentru
-  * creat repository-uri noi
-  * șters repo-uri
-  * modificat/adăugat colaboratori la proiecte
-  * creare de branch-uri noi
-  * modificat/adăugat hooks
-5. Toate proiectele __publice__ (**RFC**: și cele private??) vor avea adăugat hook-ul de IRC
-  * creează puțin zgomot pe IRC dar e mai bine decât discuții despre fitness/mâncare/politică/mâțe și ajută să vedem când avem activitate motivând astfel membrii noi să contribuie
-  * în cazul unor modificări din rea-voință ne putem prinde rapid și rezolvăm problema
-6. Fiecare responsabil pe proiect decide ce alte hook-uri și web services să adauge la proiectul lui
-7. Toate proiectele vor avea un `README` (preferabil `README.md` pentru a beneficia de toate features oferite de GitHub Markdown) în care se va descrie proiectul iar dacă este un proiect creat pentru un eveniment (hackaton, CDL, OSSS, WebDev, etc.) va exista și o secțiune în care se vor lista evenimentele în care s-a contribuit la proiect
+1. [responsabil] Trimite mail la github@rosedu.org cu request
+2. [github-team] Adaugă membru în echipa ROSEdu members
+3. [github-team] Reply la mail
 
-*NB*: punctele 3,4 se pot modifica dacă găsesc o diferență majoră între colaborator la proiect și team-member
+***
+
+# Cum adaug un membru nou la un repo privat?
+
+1. [responsabil] Trimite mail la github@rosedu.org cu request
+2. [github-team] Adaugă membru în echipa corespunzătoare proiectului
+3. [github-team] Reply la mail
+
+***
+
+# Cum procedez cu studenții la CDL/WebDev/OSOM/etc.
+
+1. [responsabil] Trimite mail la github@rosedu.org cu lista de studenți
+2. [github-team] Creează echipă temporară pentru event, adaugă lista primită în echipă
+3. [github-team] Adaugă echipa la toate repository-urile atinse la eveniment
+
+***
+
+4. [github-team] La X zile (30-60) după terminarea evenimentului verifică activitatea membrilor din echipa temporară
+    * dacă există activitate și în afara cursului, dacă persoana vrea să se implice: se mută în ROSEdu members
+5. [github-team] Șterge echipa temporară
+
+***
+
+# Cum procedez în cazul unui hackathon?
+
+1. [responsabil] Mail înainte de desfășurare
+2. [github-team] Echipă temporară cu drepturi depline (inclusiv creat de repo-uri)
+3. [responsabil] Creează echipe și repo-uri pe parcursul evenimentului (exact cum le-ar face echipa github în cazul unui request normal de repository)
+4. [responsabil] Anunța când s-a terminat evenimentul
+5. [github-team] Șterge echipele temporare
+
+***
+
+# Cum adaug un hook nou?
+
+1. [responsabil] Mail pentru request cu detalii serviciu
+2. [github-team] Adaugă hook
+    * caz particular: hook-ul e dificil de configurat: adaugă în ROSEdu owners responsabilul pentru a putea configura manual hook-ul, șterge în 24 de ore
+
+***
+
+Cum setez hook-ul de IRC?
+
+1. [github-team] Proiect -> `Settings` -> `Webhooks & Services` -> `Add service` -> `IRC` (password required)
+2. [github-team] server: `chat.freenode.net` sau `irc.freenode.net`
+3. [github-team] port: `6667`
+4. [github-team] room: `#rosedu` (în cazul repo-urilor de Haskell și `, #haskell-ro` vă rog :+1: )
+5. [github-team] check: `Long url`, `Notice` și `Active`
+6. [github-team] Send test-payload (`Test service`)
+7. [github-team] Verifică pe IRC trimiterea payloadului în 5-10 minute
