@@ -65,7 +65,7 @@
 1. [github-team] Proiect -> `Settings` -> `Webhooks & Services` -> `Add service` -> `IRC` (password required)
 2. [github-team] server: `chat.freenode.net` sau `irc.freenode.net`
 3. [github-team] port: `6667`
-4. [github-team] room: `#rosedu` (în cazul repo-urilor de Haskell și `, #haskell-ro` vă rog :+1: )
+4. [github-team] room: `#rosedu-gh` (în cazul repo-urilor de Haskell și `, #haskell-ro` vă rog :+1: )
 5. [github-team] check: `Long url`, `Notice` și `Active`
 6. [github-team] Send test-payload (`Test service`)
 7. [github-team] Verifică pe IRC trimiterea payloadului în 5-10 minute
