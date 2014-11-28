@@ -3,3 +3,5 @@
 - organigrama (aka roluri și funcții - funcții sună urât :) )
 - cu cine interacționez (cine sunt colegii mei) și cum?
 - cum mă pot implica?
+
+[[Istoric conducere|Istoric-conducere]]
