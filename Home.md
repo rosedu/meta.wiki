@@ -21,4 +21,4 @@ Acesta este wiki-ul intern ROSEdu. Este locul unde notăm informații pe care vr
 
 [[Echipe]]
 
-[[Evenimente | Events]]
+[[Evenimente]]
