@@ -1,3 +1,2 @@
-* [Cum organizez un eveniment ?](#)
-* [Cum rezerv o sala ?](#)
+* [Cum rezerv o sala ?](https://github.com/rosedu/meta/wiki/Cum-rezerv-o-sala-%3F)
 * [Cum promovez un eveniment ?](#)
