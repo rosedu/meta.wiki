@@ -45,8 +45,20 @@ At the hackathon we will invite all the students,
 and at least a company represented, which can help
 students dive into the project.
 
+## Students benefits
 
+- Learn about new technologies or will improve existent skills 
+- Team work
+- Open Source environment
+- Contributions to real projects not school related
+- Improve their resume
 
+## Company benefits
+
+- Company and Project awareness
+- Increase their community 
+- Solve bugs and add new features to their project through the contributions
+- Open Source commitment 
 
 
 
