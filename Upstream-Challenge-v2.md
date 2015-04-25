@@ -1,6 +1,4 @@
-## Upstream Challenge v2
-
-Why v2? Because we decided to change the project layout. 
+Why *v2*? Because we decided to change the project layout. 
 We will combine ROSEdu **Open Source Summer School** with **Upstream Challenge**.
 
 ### Description
