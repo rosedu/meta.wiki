@@ -1,6 +1,7 @@
 ## 2014
 * [[CDL ETTI|cdl-2014-etti]]
 * [[CDL Free for all|cdl-2014]]
+* [[ROSEdu Summer of Code|rsoc-2014]]
 
 ## 2013
 * [[CDL UniBuc|cdl-2013-unibuc]]
@@ -22,13 +23,18 @@
 
 ## 2012
 
+* [[ROSEdu Summer of Code|rsoc-2012]]
 
 ## 2011
 
+* [[ROSEdu Summer of Code|rsoc-2011]]
 ## 2010
 
+* [[ROSEdu Summer of Code|rsoc-2010]]
 ## 2009
 
+* [[ROSEdu Summer of Code|rsoc-2009]]
 ## 2008
 
+* [[ROSEdu Summer of Code|rsoc-2008]]
 ## 2007
