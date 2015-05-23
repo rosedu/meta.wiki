@@ -3,3 +3,4 @@
 * [[Cursul de Dezvoltare Liberă|cdl]]
 * [[Open Source Summer School|osss]]
 * [[WebDev|webdev]]
+* [ [Upstream-Challenge-v2 | Upstream-Challenge-v2 ]]
