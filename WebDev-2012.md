@@ -1,0 +1,1 @@
+* Perioada: semestrul 2 2012
