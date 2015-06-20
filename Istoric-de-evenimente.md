@@ -24,6 +24,7 @@
 ## 2012
 
 * [[ROSEdu Summer of Code|rsoc-2012]]
+* [[WebDev|webdev-2012]]
 
 ## 2011
 
