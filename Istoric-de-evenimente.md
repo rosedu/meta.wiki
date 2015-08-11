@@ -17,6 +17,14 @@ Lucrurile din categoria asta trebuie să aibă asociate mai multe roluri:
 * participant - student care a participat la evenimentul respectiv
 O persoană poate deține mai multe roluri pentru același eveniment.
 
+## Conferințe
+* [[MiniDebConf 2015|conf-minideb-2015]]
+
+## Upstream Challenge
+* [[2012|uc-2012]]
+* [[2013|uc-2013]]
+* [[2014|uc-2014]]
+
 ## CDL
 * [[2009|cdl-2009]]
 * [[2010|cdl-2010]]
@@ -28,6 +36,24 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 * [[FreeForAll 2014|cdl-2014]]
 * [[ETTI 2014|cdl-etti-2014]]
 * [[2015|cdl-2015]]
+
+# WebDev
+* [[2012|webdev-2012]]
+* [[2013|webdev-2013]]
+* [[2014|webdev-2014]]
+
+## D'Android
+* [[2012|android-2012]]
+
+## ROSEdu Summer Workshops
+* [[2013|workshops-2013]]
+* [[2014|workshops-2014]]
+* [[2015|workshops-2015]]
+
+## Open Source Summer School
+* [[2013|osss-2013]]
+* [[2014|osss-2014]]
+* [[2015|osss-2015]]
 
 ## ROSEdu Summer of Code
 * [[2008, rsoc-2008]]
@@ -58,11 +84,12 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 * [[2013, wouso-2013]]
 * [[2014, wouso-2014]]
 
-# WebDev
-* [[2012|webdev-2012]]
-* [[2013|webdev-2013]]
-* [[2014|webdev-2014]]
-
+## HackDay
+* [[martie 2008|hackday-martie-2008]]
+* [[martie 2011|hackday-martie-2011]]
+* [[aprilie 2011|hackday-aprilie-2011]]
+* [[septembrie 2011|hackday-sept-2011]]
+* [[aprilie 2012|hackday-aprilie-2012]]
 ## ROSEdu Tech Talks
 * [[01. Preprocesorul C|rtt-01]]
 * [[02. SSH|rtt-02]]
@@ -86,16 +113,8 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 * [[20. Testing at Mozilla|rtt-20]]
 * [[21. Spamexperts|rtt-21]]
 
-
-## ROSEdu Summer Workshops
-* [[2013|workshops-2013]]
-* [[2014|workshops-2014]]
-* [[2015|workshops-2015]]
-
-## Open Source Summer School
-* [[2013|osss-2013]]
-* [[2014|osss-2014]]
-* [[2015|osss-2015]]
+## Web Workshops
+* [[2013|web-workshops-2013]]
 
 ## CS for HighSchool
 * [[2012|cs4hs-2012]]
@@ -107,38 +126,16 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 ## Linux Essentials
 * [[2013|le-2013]]
 
-## ROSEdu Sport Day
-* [[iunie 2013|sport-iunie-2013]]
-
 ## CS for Girls
 * [[2013|cs4girls-2013]]
 
 ## Py4Girls
 * [[2014|py4girls-2014]]
 
-## Web Workshops
-* [[2013|web-workshops-2013]]
-
-## Conferințe
-* [[MiniDebConf 2015|conf-minideb-2015]]
-
-## Upstream Challenge
-* [[2012|uc-2012]]
-* [[2013|uc-2013]]
-* [[2014|uc-2014]]
-
 ## Rival Ideas
 * [[word vs. LaTeX|ri-word-latex]]
 * [[vim vs. emacs|ri-vi-emacs]]
 * [[android vs. iOS|ri-android-ios]]
 
-## D'Android
-* [[2012|android-2012]]
-
-## HackDay
-* [[martie 2008|hackday-martie-2008]]
-* [[martie 2011|hackday-martie-2011]]
-* [[aprilie 2011|hackday-aprilie-2011]]
-* [[septembrie 2011|hackday-sept-2011]]
-* [[aprilie 2012|hackday-aprilie-2012]]
-
+## ROSEdu Sport Day
+* [[iunie 2013|sport-iunie-2013]]
