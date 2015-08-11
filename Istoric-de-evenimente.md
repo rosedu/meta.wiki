@@ -5,6 +5,7 @@
 * [[hammerfall | hammerfall]]
 * [[cspay | cspay]]
 * [[rosedu-people | rosedu-people]]
+* [[site rosedu | site-rosedu]]
 * [[infrastructură | infrastructură]]
 
 #Proiecte
@@ -71,7 +72,7 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 * [[08. Voice over IP|rtt-08]]
 * [[09. Hadoop|rtt-09]]
 * [[10. Debugging|rtt-10]]
-* [[11. Advanced Bash|rtt-11]
+* [[11. Advanced Bash|rtt-11]]
 * [[12. LaTeX|rtt-12]]
 * [[13. Android API|rtt-13]]
 * [[14. Linux Networking|rtt-14]]
@@ -113,5 +114,14 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 * [[2013|uc-2013]]
 * [[2014|uc-2014]]
 
+## Rival Ideas
+* [[word vs. LaTeX|ri-word-latex]]
+* [[vim vs. emacs|ri-vi-emacs]]
+* [[android vs. iOS|ri-android-ios]]
+
 ## HackDay
 * [[martie 2008|hackday-martie-2008]]
+* [[martie 2011|hackday-martie-2011]]
+* [[aprilie 2011|hackday-aprilie-2011]]
+* [[septembrie 2011|hackday-sept-2011]]
+
