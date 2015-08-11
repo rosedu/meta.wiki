@@ -1,4 +1,5 @@
 ##2015
+* [[infrastructure, 2015 | infrastructure-2015]]
 
 ## 2014
 * [[CDL ETTI, 2014|cdl-2014-etti]]
@@ -7,6 +8,7 @@
 * [[Linux Install Fest, 2014|lif-2014]]
 * [[WoUSO dev-team, 2014 | wouso-dev-2014]]
 * [[WoUSO content-team, 2014 | wouso-content-2014]]
+* [[infrastructure, 2014 | infrastructure-2014]]
 
 ## 2013
 * [[CDL UniBuc, 2013|cdl-2013-unibuc]]
@@ -28,6 +30,7 @@
 * [[Linux Install Fest, 2013|lif-2013]]
 * [[WoUSO dev-team, 2013 | wouso-dev-2013]]
 * [[WoUSO content-team, 2013 | wouso-content-2013]]
+* [[infrastructure, 2013 | infrastructure-2013]]
 
 ## 2012
 
@@ -36,6 +39,7 @@
 * [[Linux Install Fest, 2012|lif-2012]]
 * [[WoUSO dev-team, 2012 | wouso-dev-2012]]
 * [[WoUSO content-team, 2012 | wouso-content-2012]]
+* [[infrastructure, 2012 | infrastructure-2012]]
 
 ## 2011
 
@@ -43,6 +47,7 @@
 * [[Linux Install Fest, 2011|lif-2011]]
 * [[WoUSO dev-team, 2011 | wouso-dev-2011]]
 * [[WoUSO content-team, 2011 | wouso-content-2011]]
+* [[infrastructure, 2011 | infrastructure-2011]]
 
 
 ## 2010
@@ -51,6 +56,7 @@
 * [[Linux Install Fest, 2010|lif-2010]]
 * [[WoUSO dev-team, 2010 | wouso-dev-2010]]
 * [[WoUSO content-team, 2010 | wouso-content-2010]]
+* [[infrastructure, 2010 | infrastructure-2010]]
 
 ## 2009
 
@@ -58,6 +64,7 @@
 * [[Linux Install Fest, 2009|lif-2009]]
 * [[WoUSO dev-team, 2009 | wouso-dev-2009]]
 * [[WoUSO content-team, 2009 | wouso-content-2009]]
+* [[infrastructure, 2009 | infrastructure-2009]]
 
 ## 2008
 
@@ -66,8 +73,10 @@
 * [[Linux Install Fest, octombrie 2008|lif-oct-2008]]
 * [[WoUSO dev-team, 2008 | wouso-dev-2008]]
 * [[WoUSO content-team, 2008 | wouso-content-2008]]
+* [[infrastructure, 2008 | infrastructure-2008]]
 
 ## 2007
 
 * [[WoUSO dev-team, 2007 | wouso-dev-2007]]
 * [[WoUSO content-team, 2007 | wouso-content-2007]] 
+* [[infrastructure, 2007 | infrastructure-2007]]
