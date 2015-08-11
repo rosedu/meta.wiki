@@ -90,6 +90,7 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 * [[aprilie 2011|hackday-aprilie-2011]]
 * [[septembrie 2011|hackday-sept-2011]]
 * [[aprilie 2012|hackday-aprilie-2012]]
+* [[Students4Society||hackday-oct-2013]]
 
 ## ROSEdu Tech Talks
 * [[01. Preprocesorul C|rtt-01]]
