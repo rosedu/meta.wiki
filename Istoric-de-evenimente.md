@@ -3,6 +3,7 @@
 * [[vmchecker | vmchecker]]
 * [[robocheck | robocheck]]
 * [[hammerfall | hammerfall]]
+* [[cspay | cspay]]
 * [[rosedu-people | rosedu-people]]
 * [[infrastructură | infrastructură]]
 
@@ -60,7 +61,28 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 * [[2014|webdev-2014]]
 
 ## ROSEdu Tech Talks
-* [[2013|rtt-2013]]
+* [[01. Preprocesorul C|rtt-01]]
+* [[02. SSH|rtt-02]]
+* [[03. Git|rtt-03]]
+* [[04. Python WSGI|rtt-04]]
+* [[05. Network Security|rtt-05]]
+* [[06. Profiling & Systemtap|rtt-06]]
+* [[07. Debian Packaging|rtt-07]]
+* [[08. Voice over IP|rtt-08]]
+* [[09. Hadoop|rtt-09]]
+* [[10. Debugging|rtt-10]]
+* [[11. Advanced Bash|rtt-11]
+* [[12. LaTeX|rtt-12]]
+* [[13. Android API|rtt-13]]
+* [[14. Linux Networking|rtt-14]]
+* [[15. iptables|rtt-15]]
+* [[16. Instrumente colaborative|rtt-16]]
+* [[17. Monitorizarea rețelelor|rtt-17]]
+* [[18. Unicode|rtt-18]]
+* [[19. Crash course and overview of Mozilla technologies|rtt-19]]
+* [[20. Testing at Mozilla|rtt-20]]
+* [[21. Spamexperts|rtt-21]]
+
 
 ## ROSEdu Summer Workshops
 * [[2013|workshops-2013]]
@@ -90,3 +112,6 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 ## Upstream Challenge
 * [[2013|uc-2013]]
 * [[2014|uc-2014]]
+
+## HackDay
+* [[martie 2008|hackday-martie-2008]]
