@@ -6,6 +6,7 @@
 * [[cspay | cspay]]
 * [[rosedu-people | rosedu-people]]
 * [[site rosedu | site-rosedu]]
+* [[tech blog| tech-blog]]
 * [[infrastructură | infrastructură]]
 
 #Proiecte
@@ -19,7 +20,8 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 ## CDL
 * [[2009|cdl-2009]]
 * [[2010|cdl-2010]]
-* [[2011|cdl-2011]]
+* [[primăvara 2011|cdl-p-2011]]
+* [[toamna 2011|cdl-t-2011]]
 * [[2012|cdl-2012]]
 * [[FreeForAll 2013|cdl-2013]]
 * [[unibuc 2013|cdl-unibuc-2013]]
@@ -96,6 +98,7 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 * [[2015|osss-2015]]
 
 ## CS for HighSchool
+* [[2012|cs4hs-2012]]
 * [[2013|cs4hs-2013]]
 
 ## Py4School
@@ -104,13 +107,23 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 ## Linux Essentials
 * [[2013|le-2013]]
 
+## ROSEdu Sport Day
+* [[iunie 2013|sport-iunie-2013]]
+
 ## CS for Girls
 * [[2013|cs4girls-2013]]
+
+## Py4Girls
+* [[2014|py4girls-2014]]
 
 ## Web Workshops
 * [[2013|web-workshops-2013]]
 
+## Conferințe
+* [[MiniDebConf 2015|conf-minideb-2015]]
+
 ## Upstream Challenge
+* [[2012|uc-2012]]
 * [[2013|uc-2013]]
 * [[2014|uc-2014]]
 
@@ -119,9 +132,13 @@ O persoană poate deține mai multe roluri pentru același eveniment.
 * [[vim vs. emacs|ri-vi-emacs]]
 * [[android vs. iOS|ri-android-ios]]
 
+## D'Android
+* [[2012|android-2012]]
+
 ## HackDay
 * [[martie 2008|hackday-martie-2008]]
 * [[martie 2011|hackday-martie-2011]]
 * [[aprilie 2011|hackday-aprilie-2011]]
 * [[septembrie 2011|hackday-sept-2011]]
+* [[aprilie 2012|hackday-aprilie-2012]]
 
