@@ -1,41 +1,50 @@
 ## 2014
-* [[CDL ETTI|cdl-2014-etti]]
-* [[CDL Free for all|cdl-2014]]
-* [[ROSEdu Summer of Code|rsoc-2014]]
+* [[CDL ETTI, 2014|cdl-2014-etti]]
+* [[CDL Free for all, 2014|cdl-2014]]
+* [[ROSEdu Summer of Code, 2014|rsoc-2014]]
+* [[Linux Install Fest, 2014|lif-2014]]
 
 ## 2013
-* [[CDL UniBuc|cdl-2013-unibuc]]
-* [[CS for High School|_cs4hs-2013]]
-* [[Py4School|py4school-2013]]
-* [[Tech Talks (with Spam Experts)|tt-2013-spam]]
-* [[WebDev|webdev-2013]]
-* [[World of USO|wouso-2013]]
-* [[Linux Install Fest|lif-2013]]
-* [[Linux Essentials|le-2013]]
-* [[Summer Workshops|workshops-2013]]
-* [[ROSEdu Summer of Code|rsoc-2013]]
-* [[Open Source Summer School|osss-2013]]
-* [[CS for Girls|cs4girls-2013]]
-* [[Web Workshops|Web-Workshops-2013]]
+* [[CDL UniBuc, 2013|cdl-2013-unibuc]]
+* [[CS for High School, 2013|_cs4hs-2013]]
+* [[Py4School, 2013|py4school-2013]]
+* [[Tech Talks (with Spam Experts), 2013|tt-2013-spam]]
+* [[WebDev, 2013|webdev-2013]]
+* [[World of USO, 2013|wouso-2013]]
+* [[Linux Install Fest, 2013|lif-2013]]
+* [[Linux Essentials, 2013|le-2013]]
+* [[Summer Workshops, 2013|workshops-2013]]
+* [[ROSEdu Summer of Code, 2013|rsoc-2013]]
+* [[Open Source Summer School, 2013|osss-2013]]
+* [[CS for Girls, 2013|cs4girls-2013]]
+* [[Web Workshops, 2013|Web-Workshops-2013]]
 * [[CDL 2013|cdl-2013]]
-* [[Workshop dezvoltarea carierei|workshop-2013-cariere]]
-* [[Upstream Challenge|uc-2013]]
+* [[Workshop dezvoltarea carierei, 2013|workshop-2013-cariere]]
+* [[Upstream Challenge, 2013|uc-2013]]
+* [[Linux Install Fest, 2013|lif-2013]]
 
 ## 2012
 
-* [[ROSEdu Summer of Code|rsoc-2012]]
-* [[WebDev|webdev-2012]]
+* [[ROSEdu Summer of Code, 2012|rsoc-2012]]
+* [[WebDev, 2012|webdev-2012]]
+* [[Linux Install Fest, 2012|lif-2012]]
 
 ## 2011
 
-* [[ROSEdu Summer of Code|rsoc-2011]]
+* [[ROSEdu Summer of Code, 2011|rsoc-2011]]
+* [[Linux Install Fest, 2011|lif-2011]]
 ## 2010
 
-* [[ROSEdu Summer of Code|rsoc-2010]]
+* [[ROSEdu Summer of Code, 2010|rsoc-2010]]
+* [[Linux Install Fest, 2010|lif-2010]]
 ## 2009
 
-* [[ROSEdu Summer of Code|rsoc-2009]]
+* [[ROSEdu Summer of Code, 2009|rsoc-2009]]
+* [[Linux Install Fest, 2009|lif-2009]]
 ## 2008
 
-* [[ROSEdu Summer of Code|rsoc-2008]]
+* [[ROSEdu Summer of Code, 2008|rsoc-2008]]
+* [[Linux Install Fest, mai 2008|lif-mai-2008]]
+* [[Linux Install Fest, octombrie 2008|lif-oct-2008]]
+
 ## 2007
