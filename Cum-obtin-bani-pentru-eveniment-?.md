@@ -1,6 +1,6 @@
 Bugetul este important atat pentru noi, cat si pentru tine, ca sa te poti organiza mai bine, sa te poti incadra in suma propusa si sa nu mergi de prea multe ori la cumparaturi.
 
-In primul rand ai nevoie de un plan. Gandeste-te ce cumparaturi vrei sa faci, raportat la numarul de participanti la eveniment si premiile dorite si vino cu un **Buget al evenimentului** (o lista de cumparaturi, cu preturi si numar de bucati) care sa fie aprobat de catre [consiliul](consiliu@lists.rosedu.org).
+In primul rand ai nevoie de un plan. Gandeste-te ce cumparaturi vrei sa faci, raportat la numarul de participanti la eveniment si premiile dorite si vino cu un **Buget al evenimentului** (o lista de cumparaturi, cu preturi si numar de bucati) care sa fie aprobat de catre [consiliu](consiliu@lists.rosedu.org).
 
 Poti cumpara lucruri in avans si iti returnam banii, sau poti lua, intr-o singura transa suma alocata pentru evenimentul tau. **Pentru cumparaturi, ai nevoie de factura, pentru facturi > 100 RON, sau de un bon stampilat, pentru sume < 100 RON.** Datele de facturare le gasesti pe [rosedu.org/legal](http://www.rosedu.org/legal/).
 
