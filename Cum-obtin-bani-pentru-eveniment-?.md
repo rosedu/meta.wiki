@@ -1,4 +1,4 @@
-Bugetul nu e neaparat important pentru noi, ci pentru tine, ca sa te poti organiza mai bine, pentru a te putea incadra in suma propusa si a nu merge de prea multe ori la cumparaturi.
+Bugetul este important atat pentru noi, cat si pentru tine, ca sa te poti organiza mai bine, sa te poti incadra in suma propusa si sa nu mergi de prea multe ori la cumparaturi.
 
 Poti cumpara lucruri in avans si iti returnam banii in baza chitantei stampilate sau a facturii (pentru sume > 100 RON).
 
