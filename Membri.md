@@ -1,0 +1,1 @@
+Adeziunea unui membru nou
