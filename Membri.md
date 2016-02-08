@@ -1,1 +1,1 @@
-Adeziunea unui membru nou
+[Adeziunea unui membru nou](https://github.com/rosedu/meta/wiki/Adeziunea-unui-membru-nou)
