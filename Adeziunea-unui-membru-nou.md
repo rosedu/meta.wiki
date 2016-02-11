@@ -5,7 +5,7 @@
 
 2. Viitorul membru, indiferent de tip, are nevoie de 3 voturi de la membri pentru a fi acceptat.
 
-3. Noul membru (ex-viitorul membru) este rugat să se asigure ca a citit **statutul** și **regulamentul de ordine interioară** și că știe care sunt [beneficiile și obligațiile sale](https://docs.google.com/a/rosedu.org/document/d/1j841pjrylz-XwK9sQ3wMoYtRDRYiDihykjt-Icoerx4/edit?usp=sharing).
+3. Noul membru (referit anterior ca viitorul membru) este rugat să se asigure ca a citit **statutul** și **regulamentul de ordine interioară** și că știe care sunt [beneficiile și obligațiile sale](https://docs.google.com/a/rosedu.org/document/d/1j841pjrylz-XwK9sQ3wMoYtRDRYiDihykjt-Icoerx4/edit?usp=sharing).
 
 4. Noul membru trebuie să aducă [cererea de adeziune](https://docs.google.com/uc?export=download&id=0By6_as_hLrdobFBMRHF4WXBneDg) și să spună ce adresă de email (@rosedu) dorește să aibă, precum și adresă cu care dorește să fie înscris pe listele ROSEdu.
 
