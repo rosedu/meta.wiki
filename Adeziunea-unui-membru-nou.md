@@ -9,6 +9,8 @@
 
 4. Noul membru trebuie să aducă [cererea de adeziune](https://docs.google.com/uc?export=download&id=0By6_as_hLrdobFBMRHF4WXBneDg) Consiliului Director, ce trebuie să aprobe cererea.
 
-5. Noul membru își alege o adresă de email (@rosedu.org) și va fi adăugat pe [lista de membri](members@lists.rosedu.org).
+5. Noul membru trimite email către apps@rosedu.org cu adresa de email (@rosedu.org) pe care o dorește.
 
-6. Pentru a deveni **membru asociat** noul membru are nevoie de votul Adunării Generale pentru a fi acceptat.
+6. Noul membru trimite email către lists@rosedu.org cu adresa de email cu care dorește să fie adăugat pe [lista de membri](members@lists.rosedu.org).
+
+7. Pentru a deveni **membru asociat** noul membru are nevoie de votul Adunării Generale pentru a fi acceptat.
