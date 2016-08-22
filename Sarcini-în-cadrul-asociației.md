@@ -1,7 +1,7 @@
 Sarcinile din cadrul asociației sunt gestionate folosind bug tracker-ul de pe [github.com/meta](https://github.com/rosedu/meta/issues). Folosim GitHub pentru ca cea mai mare parte a membrilor asociației știu să lucreze cu el și îl folosesc în mod regulat.
 
 ## De ce ?
-Acest lucru de ajută să:
+Acest lucru ne ajută să:
 * creștem vizibilitatea activităților din cadrul asociației, atât pentru persoanele externe comunității, cât și pentru membri acesteia
 * ținem evidența activițății membrilor asociației
 * ținem sarcinile lângă documentație
