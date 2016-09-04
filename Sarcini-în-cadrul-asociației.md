@@ -18,9 +18,7 @@ Orice membru poate intervenii, prin **comentarii** și detalia procesul sau ajut
 
 Pentru ca aceste sarcini sunt **publice**, folosiți link-uri la resurse din Google Drive, dacă este nevoie de partajarea informațiilor.
 
+Folosiți limba română (de preferat) sau engleză. Diacriticile **nu** sunt vitale.
+
 ## Nu am acces la resursa X
 Accesul la resursele asociației nu ar trebui sa fie o problemă. Cere și vei primi.
-
-
-
-TODO: model sarcină, acces la resurse externe
