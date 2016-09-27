@@ -25,6 +25,19 @@ Linux Install Fest, un eveniment inspirat din tradiționalele întâlniri ale oa
 * găzduirea unui banner în cadrul evenimentului
 * găzduirea unui pannel, unde o persoană poate veni și vorbi despre firma sponsorizatoare
 
+***
+
+# lpic.ro
+
+### Descriere
+lpic.ro reprezintă un proiect prin care oferim training-uri de Linux și certificări persoanelor dornice să învețe. Partener oficial LPI, academia oferă cursuri Linux Essentials, LPIC-101 și LPIC-102, construite pe baza programei oficiale, iar alături de AUF, organizăm sesiuni de examinare la prețuri reduse.
+
+### Ce poate fi sponsorizat ?
+* sponsorizarea totală sau parțială a taxei de participare, pentru un număr de persoane
+
+### Ce putem oferi noi pentru sponsori ?
+* menționarea numelui și logo-ului pe pagina lpic.ro
+* menționarea companiei în cadrul cursurilor și laboratoarelor
 
 __________________________________________________________________
 OLD:
