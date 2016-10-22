@@ -15,13 +15,13 @@ Wikimedia Challenge powered by ROSEdu is a contest organized by the Wikimedia co
 
 ### General 
    
-   - Timeframe: 1st of November - 31 March 2017
+   - Timeframe: 1st of November - 1st March 2017
    - For all the people who live in Romania, for the entire event, since the 1st prize contains a plane ticket from RO 
    - 
 
 ### Hackathons
    
-   - 3 hacks: 12 November, one in ~ February (middle) and one in March (at the end)
+   - 3 hacks: 12 November, one in ~ January/February (middle) and one at the end
 
 #### Prizes
       
