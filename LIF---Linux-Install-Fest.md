@@ -25,7 +25,7 @@ Acest evenimiment atrage în fiecare an din ce în ce mai mulți studenți, de l
 
 # Feedback
 
-1. @maria - după edițiile 2015, 2016
+### @maria - după edițiile 2015, 2016
 
 1. Să hotărâm data de la început de septembrie, știu că depindem
 de LAN Party, dar avem nevoie de sponsorizare - e greu fără stick-uri
