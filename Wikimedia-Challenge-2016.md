@@ -12,9 +12,31 @@ Wikimedia Challenge powered by ROSEdu is a contest organized by the Wikimedia co
   - Budget
 
 2. Plan Wikimedia Challenge
-   - General
+   - General 
+      - Timeframe: 1st of November - 31 March 2017
+
    - Hackathons
+      - 3 hacks: 12 November, one in ~ February (middle) and one in March (at the end)
+
    - Prizes
+      - 3 from Wikimedia for participants: top 3 contributors
+      - 1 from ROSEdu for the most popular mentor. What she/he has to do to win? This:
+          - be in the ROSEdu community (subscried to rosedu-general), but not a full member of ROSEdu
+          - participate at least at one hack as mentor
+          - at the end participants will vote their favourite mentor, get the most votes
+
    - Challenge Platform 
+      Where we will gather all the PRs and compute each participants score, per PR and in total.
 
 3. Promote event
+  - Create Facebook events:
+     - One for the challenge: https://www.facebook.com/events/1123787704372324/
+     - One for each hackathon: https://www.facebook.com/events/1839035899661424/
+
+  - Create events banners 
+     - I used [Canva](https://canva.com)
+     - The Wikimedia logo has to be on white background, so I played a bit, because for ROSEdu we don't have restrictions, I added the Wikemdia green background for our logo.
+  
+  - Share events on Twitter, Facebook
+
+  - Talk with other organisations to share the event 
