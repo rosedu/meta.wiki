@@ -6,29 +6,35 @@ Wikimedia Challenge powered by ROSEdu is a contest organized by the Wikimedia co
 
 # Organisation
 
-1. Get Wikimedia Grant
+## Get Wikimedia Grant
   - Project description
   - Expectations
   - Budget
 
-2. Plan Wikimedia Challenge
-   - General 
-      - Timeframe: 1st of November - 31 March 2017
+## Plan Wikimedia Challenge
 
-   - Hackathons
-      - 3 hacks: 12 November, one in ~ February (middle) and one in March (at the end)
+#### General 
+   
+   - Timeframe: 1st of November - 31 March 2017
 
-   - Prizes
-      - 3 from Wikimedia for participants: top 3 contributors
-      - 1 from ROSEdu for the most popular mentor. What she/he has to do to win? This:
-          - be in the ROSEdu community (subscried to rosedu-general), but not a full member of ROSEdu
-          - participate at least at one hack as mentor
-          - at the end participants will vote their favourite mentor, get the most votes
+### Hackathons
+   
+   - 3 hacks: 12 November, one in ~ February (middle) and one in March (at the end)
 
-   - Challenge Platform 
-      Where we will gather all the PRs and compute each participants score, per PR and in total.
+#### Prizes
+      
+- 3 prizes from Wikimedia for participants: top 3 contributors
+- 1 prize from ROSEdu for the most popular mentor. What she/he has to do to win? This:        
+  - be in the ROSEdu community (subscried to rosedu-general), but not a full member of ROSEdu
+  - participate at least at one hack as mentor
+  - at the end participants will vote their favourite mentor, get the most votes
 
-3. Promote event
+#### Challenge Platform 
+  - Where we will gather all the PRs and compute each participants score, per PR and in total.
+  - We have to integrate the platform with Gerrit, since Wikimedia uses Gerrit not GitHub for PR.
+  - Check related GitHub issues [here](https://github.com/rosedu/challenge/issues?q=is%3Aissue+is%3Aopen+label%3AWikimediaChallenge)
+
+## Promote event
   - Create Facebook events:
      - One for the challenge: https://www.facebook.com/events/1123787704372324/
      - One for each hackathon: https://www.facebook.com/events/1839035899661424/
