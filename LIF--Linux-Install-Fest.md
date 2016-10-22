@@ -1,6 +1,7 @@
 # LIF
 
 Eveniment anual ce are ca scop instalarea sistemelor de operare GNU/Linux pentru studenții anului I, și nu numai, pe calculatoarele personale ale acestora. Lucru ce-i ajută la cursurile și laboratoarele din anii ce urmează, în special la materiile din aria Sistemelor de Operare.
+
 Acest evenimiment atrage în fiecare an din ce în ce mai mulți studenți, de la UPB, UniBuc, Construcții etc.
 
 # Facts
@@ -33,7 +34,7 @@ pentru mentori și trebuie să vină ei cu ele de acasă, plus trebuie să
 ne asigurăm că pe stick-uri este o versiune corectă și updated the OS.
 Lucrurile astea iau timp, pentru că ... e muncă manuală.
 
-Putem organiza mici concursuri cu premii gen tricouri etc, ar fi fun.
+   Putem organiza mici concursuri cu premii gen tricouri etc, ar fi fun.
 Lumea anul ăsta a venit și a plecat.. anul trecut chiar am stat de vorbă,
 au rămas după eveniment - a fost mai caldă atmosfera.
 
@@ -42,10 +43,10 @@ pentru participanți. Nu e ok să lăsăm participanții să vină când doresc,
 pentru că mentori nu au o disponibilitate suficient de mare să 
 ne asigurăm că avem o proporție mentor / participanți acceptabilă.
 
-Aș sparge evenimentul pe sloturi a două ore, cu un număr maxim de
+  Aș sparge evenimentul pe sloturi a două ore, cu un număr maxim de
 participanți pe oră și care să fie corelate cu disponibilitatea mentorilor.
 
-Va ajuta și la onboarding, unde trebuie să le luăm datele și unde am
+  Va ajuta și la onboarding, unde trebuie să le luăm datele și unde am
 putea să-i trimitem direct la un mentor, nu rătăciți pe holuri.
 în plus putem organiza și sesiuni pentru sponsori, dar și una /două 
 prezentări ROSEdu. E o șansă perfectă să ne creștem comunitatea.
