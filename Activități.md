@@ -25,7 +25,7 @@ Linux Install Fest, un eveniment inspirat din tradiționalele întâlniri ale oa
 * găzduirea unui banner în cadrul evenimentului
 * găzduirea unui pannel, unde o persoană poate veni și vorbi despre firma sponsorizatoare
 
-[Mai multe](https://github.com/rosedu/meta/wiki/LIF---Linux-Install-Fest)
+[Mai multe](https://github.com/rosedu/meta/wiki/LIF--Linux-Install-Fest)
 ***
 
 # lpic.ro
