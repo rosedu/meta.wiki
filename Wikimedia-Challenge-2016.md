@@ -13,9 +13,11 @@ Wikimedia Challenge powered by ROSEdu is a contest organized by the Wikimedia co
 
 ## Plan Wikimedia Challenge
 
-#### General 
+### General 
    
    - Timeframe: 1st of November - 31 March 2017
+   - For all the people who live in Romania, for the entire event, since the 1st prize contains a plane ticket from RO 
+   - 
 
 ### Hackathons
    
