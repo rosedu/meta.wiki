@@ -13,3 +13,7 @@ ROSEdu Summer Workshops aduc amuzament verii prin workshop-uri interactive. Work
 ## Necesități
 
 ## Meta necesități
+
+## Feedback
+
+1.  Un target pentru anul viitor ar fi sa fie pastrate toate workshop-urile organizate in ultimele editii, dar sa fie gasite si noi tematici care sa extinda "currriculumul" de pana acum.
