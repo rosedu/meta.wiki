@@ -27,4 +27,17 @@ Cursul își propune să ajute studenții aflați în primii ani de studiu din t
 
 ## Proiecte
   
-## Cursuri
+  - Este nevoie de proiecte open source ai caror mentor(i) să poată participa
+    în fiecare sâmbătă la întâlniri, să pregătească task-uri pentru studenți. 
+  - Cel puțin 4 proiecte, fiecare mentor(i) trebuie să stabilească câți studenți 
+    poate să primească per proiect. Ar trebui ca în total să fie minim 12 studenți,
+    de obicei se mai retrag.
+
+## Prezentări
+
+  - Fiecare săptămână are o prezentare sau două (2h/1h) tehnice sau non-tehnice, mai puțin
+    prima și ultima întâlnire. 
+  - La prima întâlnire mentorii țin prezentări ale proiectelor, pentru ca fiecare participant
+    să poată să aleagă proiectul la care vor să contribuie.
+  - La ultima întâlnire, unde are loc și premierea, se obișnuiește ca fiecare participant să
+    prezinte ce a învățat și la ce a lucrat pe parcursul evenimentului.
