@@ -11,15 +11,17 @@ Cursul își propune să ajute studenții aflați în primii ani de studiu din t
 
   Necesități:
 
-   1.  
+   1.  Pre eveniment
       - problemă pentru înscriere
       - mentori și proiecte
       - profesori pentru cursurile tehnice
    
-   2. 
+   2. Eveniment
       - infrastructură de tip laborator
       - persoane care să deschidă sala, să o închidă și să asiste cu necesități întâlnirile
       - sucuri și ronțăieli pentru toată lumea pe parcursul întâlnirilor
+
+   3. Final de eveniment
       - tricouri și diplome pentru participanți și mentori/prezentatori la final 
       - bani pentru berea de final
 
