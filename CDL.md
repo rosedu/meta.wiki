@@ -10,15 +10,16 @@ Cursul își propune să ajute studenții aflați în primii ani de studiu din t
 
   Necesități:
 
-   1.  - problemă pentru înscriere
-       - mentori și proiecte
-       - profesori pentru cursurile tehnice
+   1.  
+      - problemă pentru înscriere
+      - mentori și proiecte
+      - profesori pentru cursurile tehnice
    2. 
-    - infrastructură de tip laborator
-    - persoane care să deschidă sala, să o închidă și să asiste cu necesități întâlnirile
-    - sucuri și ronțăieli pentru toată lumea pe parcursul întâlnirilor
-    - tricouri și diplome pentru participanți și mentori/prezentatori la final 
-    - bani pentru berea de final
+      - infrastructură de tip laborator
+      - persoane care să deschidă sala, să o închidă și să asiste cu necesități întâlnirile
+      - sucuri și ronțăieli pentru toată lumea pe parcursul întâlnirilor
+      - tricouri și diplome pentru participanți și mentori/prezentatori la final 
+      - bani pentru berea de final
 
 ## Proiecte
   
