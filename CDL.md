@@ -1,1 +1,3 @@
-# Community Development Lab aka CDL
+# Community Development Lab - CDL
+
+## Facts
